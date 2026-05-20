@@ -1,0 +1,10 @@
+^C:\USERS\ADNAN\CODING\CHETRECORDS\BUILD\CMAKEFILES\7EE2BBD78C0516BFA245DF0AAA47A529\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/adnan/coding/chetrecords -BC:/Users/adnan/coding/chetrecords/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/adnan/coding/chetrecords/build/ChetReplay.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

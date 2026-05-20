@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\adnan\coding\chetrecords\build\_deps\nlohmann_json-subbuild\CMakeFiles\54ed4aa2412937c1fb4f8bf1e8ab176e\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{17D4AA2F-7B6B-37E6-BEE0-18EE0593C0DE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

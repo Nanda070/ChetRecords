@@ -1,0 +1,14 @@
+# Target labels
+ spdlog-populate
+# Source files and their labels
+C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-subbuild/CMakeFiles/spdlog-populate
+C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-subbuild/CMakeFiles/fe882e39c9106cd8856740dfffde3fbc/spdlog-populate.rule
+C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-subbuild/CMakeFiles/8510a53d9726a3845ff8ba586c353a05/spdlog-populate-complete.rule
+C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-subbuild/CMakeFiles/67b013e001aecb323bb552f6ea7d8744/spdlog-populate-build.rule
+C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-subbuild/CMakeFiles/67b013e001aecb323bb552f6ea7d8744/spdlog-populate-configure.rule
+C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-subbuild/CMakeFiles/67b013e001aecb323bb552f6ea7d8744/spdlog-populate-download.rule
+C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-subbuild/CMakeFiles/67b013e001aecb323bb552f6ea7d8744/spdlog-populate-install.rule
+C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-subbuild/CMakeFiles/67b013e001aecb323bb552f6ea7d8744/spdlog-populate-mkdir.rule
+C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-subbuild/CMakeFiles/67b013e001aecb323bb552f6ea7d8744/spdlog-populate-patch.rule
+C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-subbuild/CMakeFiles/67b013e001aecb323bb552f6ea7d8744/spdlog-populate-test.rule
+C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-subbuild/CMakeFiles/67b013e001aecb323bb552f6ea7d8744/spdlog-populate-update.rule

@@ -1,0 +1,5 @@
+set(__QT_DEPLOY_TARGET_spdlog_FILE C:/Users/adnan/coding/chetrecords/build/_deps/spdlog-build/MinSizeRel/spdlog.lib)
+set(__QT_DEPLOY_TARGET_spdlog_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET_ChetReplay_FILE C:/Users/adnan/coding/chetrecords/build/MinSizeRel/ChetReplay.exe)
+set(__QT_DEPLOY_TARGET_ChetReplay_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_ChetReplay_RUNTIME_DLLS C:/Qt/6.11.1/msvc2022_64/bin/Qt6Widgets.dll;C:/Qt/6.11.1/msvc2022_64/bin/Qt6Gui.dll;C:/Qt/6.11.1/msvc2022_64/bin/Qt6Core.dll)

@@ -1,0 +1,10 @@
+^C:\USERS\ADNAN\CODING\CHETRECORDS\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/adnan/coding/chetrecords -BC:/Users/adnan/coding/chetrecords/build --check-stamp-file C:/Users/adnan/coding/chetrecords/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
